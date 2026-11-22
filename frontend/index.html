@@ -3,18 +3,101 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Python Mentor - AI Chatbot</title>
+    <title>Python Mentor</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <!-- Highlight.js Dark Theme -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+
 </head>
 
 <body>
 
-    <!-- Chatbot content will go here -->
+    <div class="chat-container">
 
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+
+                <h2>Python Mentor</h2>
+
+                <button id="new-chat-btn">+ New Chat</button>
+
+            </div>
+
+            <div class="chat-history">
+
+                <h3>Chat History</h3>
+
+                <div id="chat-list">
+                    <!-- Conversations will appear here -->
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CHAT AREA -->
+        <main class="chat-main">
+
+            <div class="chat-header">
+
+                <h2>Python Mentor</h2>
+
+            </div>
+
+
+            <section class="chat-messages" id="chat-messages">
+
+                <div class="message ai-message">
+
+                    Hello! Welcome to Python Mentor.
+                    How can I help you learn Python today?
+
+                </div>
+
+            </section>
+
+
+            <div class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Ask me anything about Python..."
+                >
+
+                <button id="send-btn">Send</button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- MARKDOWN LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+
+    <!-- HTML SANITIZATION LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+
+
+    <!-- HIGHLIGHT.JS LIBRARY -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+
+
+    <!-- OUR JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>

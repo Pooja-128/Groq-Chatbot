@@ -1,0 +1,458 @@
+
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main webpage */
+body {
+    background-color: #111827;
+    color: #F9FAFB;
+    font-family: Arial, sans-serif;
+}
+
+/* Main chatbot container */
+.chat-container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    background-color: #1F2937;
+    padding: 20px;
+    border-right: 1px solid #374151;
+}
+
+/* Sidebar heading */
+.sidebar h2 {
+    color: #0D9488;
+    margin-bottom: 25px;
+}
+
+/* New chat button */
+#new-chat-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #0D9488;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Chat history */
+.chat-history {
+    margin-top: 30px;
+}
+
+.chat-history h3 {
+    color: #9CA3AF;
+    font-size: 14px;
+}
+
+
+/* Main chat area */
+.chat-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Chat header */
+.chat-header {
+    height: 70px;
+    background-color: #1F2937;
+    border-bottom: 1px solid #374151;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header h2 {
+    font-size: 18px;
+}
+
+.chat-header span {
+    color: #10B981;
+    font-size: 13px;
+}
+
+
+/* Chat messages section */
+.chat-messages {
+    flex: 1;
+    padding: 25px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Common message styling */
+.message {
+    max-width: 70%;
+    padding: 15px;
+    border-radius: 12px;
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+/* AI message */
+.ai-message {
+    background-color: #1F2937;
+    color: #F9FAFB;
+    align-self: flex-start;
+}
+
+/* Chat input area */
+.chat-input-area {
+    display: flex;
+    gap: 12px;
+    padding: 20px;
+    background-color: #1F2937;
+    border-top: 1px solid #374151;
+}
+
+/* Text input */
+#user-input {
+    flex: 1;
+    padding: 14px;
+    background-color: #111827;
+    color: #F9FAFB;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+/* Input focus */
+#user-input:focus {
+    border-color: #0D9488;
+}
+
+/* Send button */
+#send-btn {
+    padding: 12px 25px;
+    background-color: #0D9488;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Send button hover */
+#send-btn:hover {
+    background-color: #0F766E;
+}
+
+
+/* User message */
+.user-message {
+    background-color: #0D9488;
+    color: white;
+    align-self: flex-end;
+}
+
+
+/* =====================================
+   CHAT HISTORY LIST
+===================================== */
+
+#chat-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+/* Individual chat item */
+
+.chat-item {
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: #D1D5DB;
+    cursor: pointer;
+    font-size: 14px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    transition: background 0.2s ease;
+}
+
+/* Hover effect */
+
+.chat-item:hover {
+    background-color: #374151;
+}
+
+
+.chat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.chat-item span {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.delete-chat-btn {
+    background: transparent;
+    color: #9CA3AF;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 2px 6px;
+}
+
+.delete-chat-btn:hover {
+    color: #EF4444;
+}
+
+
+/* ==========================================
+   CHAT HISTORY
+========================================== */
+
+#chat-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.chat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: #D1D5DB;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.chat-item:hover {
+    background-color: #374151;
+}
+
+.chat-item span {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+
+/* ==========================================
+   RENAME BUTTON
+========================================== */
+
+.rename-chat-btn {
+    background: transparent;
+    color: #9CA3AF;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 2px 6px;
+}
+
+.rename-chat-btn:hover {
+    color: #0D9488;
+}
+
+
+/* ==========================================
+   DELETE BUTTON
+========================================== */
+
+.delete-chat-btn {
+    background: transparent;
+    color: #9CA3AF;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 2px 6px;
+}
+
+.delete-chat-btn:hover {
+    color: #EF4444;
+}
+
+
+/* ==========================================
+   AI MESSAGE MARKDOWN FORMATTING
+========================================== */
+
+.ai-message h1,
+.ai-message h2,
+.ai-message h3 {
+    margin: 12px 0;
+    color: #F9FAFB;
+}
+
+.ai-message p {
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+.ai-message strong {
+    color: #FFFFFF;
+}
+
+.ai-message ul,
+.ai-message ol {
+    margin: 10px 0;
+    padding-left: 25px;
+}
+
+.ai-message li {
+    margin: 6px 0;
+}
+
+.ai-message blockquote {
+    border-left: 3px solid #0D9488;
+    padding-left: 12px;
+    color: #D1D5DB;
+    margin: 12px 0;
+}
+
+.ai-message a {
+    color: #2DD4BF;
+}
+
+.ai-message pre {
+    background-color: #0B1120;
+    padding: 14px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 12px 0;
+}
+
+.ai-message code {
+    background-color: #374151;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+}
+
+.ai-message pre code {
+    background: transparent;
+    padding: 0;
+}
+
+.ai-message table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 12px 0;
+}
+
+.ai-message th,
+.ai-message td {
+    border: 1px solid #4B5563;
+    padding: 8px;
+    text-align: left;
+}
+
+
+/* ==========================================
+   AI MESSAGE MARKDOWN FORMATTING
+========================================== */
+
+.ai-message h1,
+.ai-message h2,
+.ai-message h3 {
+    margin: 12px 0;
+    color: #F9FAFB;
+}
+
+.ai-message p {
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+.ai-message strong {
+    color: #FFFFFF;
+}
+
+.ai-message ul,
+.ai-message ol {
+    margin: 10px 0;
+    padding-left: 25px;
+}
+
+.ai-message li {
+    margin: 6px 0;
+}
+
+.ai-message blockquote {
+    border-left: 3px solid #0D9488;
+    padding-left: 12px;
+    color: #D1D5DB;
+    margin: 12px 0;
+}
+
+.ai-message a {
+    color: #2DD4BF;
+}
+
+.ai-message pre {
+    background-color: #0B1120;
+    padding: 14px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 12px 0;
+}
+
+.ai-message code {
+    background-color: #374151;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+}
+
+.ai-message pre code {
+    background: transparent;
+    padding: 0;
+}
+
+.ai-message table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 12px 0;
+}
+```
+
+Highlight.js will use its own theme CSS, so you do not need to manually color Python keywords.
+
+---
+
+## 4. Test Python Mentor
+
+Run the backend:
+
+```powershell
+uv run uvicorn backend.main:app --reload
+```
+
+Open your frontend using Live Server and ask:
+
+> Write a Python program to check whether a number is prime. Explain the code line by line.
+
+<text color="success" weight="medium">Expected:</text> The Python code should display different colors for keywords, strings, functions, comments and other syntax elements.
+
+If it works, our next improvement will be **Copy Code buttons on AI code blocks**, which is an important feature for a programming chatbot.
